@@ -5,7 +5,7 @@ export const siteConfig = {
   tagline: "Shoot Coordinator · Talent Booker",
   metaDescription:
     "Summer Et Al is a Dubai-based production coordination, talent booking, and brand partnerships studio for commercial, fashion, and editorial shoots.",
-  email: "jaychukwu18@gmail.com",
+  email: "hello@summeretal.com",
   phone: "+971 54 560 5237",
   phoneHref: "+971545605237",
   location: "Dubai, UAE",
