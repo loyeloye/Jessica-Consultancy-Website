@@ -18,12 +18,11 @@ export default function ServicesPage() {
           <Reveal>
             <p className="mb-4 text-xs uppercase tracking-[0.25em] text-accent">Services</p>
             <h1 className="font-display text-4xl leading-tight sm:text-5xl">
-              Production, talent, and direction — one point of contact.
+              Production, talent, and partnerships — one point of contact.
             </h1>
             <p className="mt-6 text-base leading-relaxed text-paper/75 sm:text-lg">
               From talent representation and brand partnerships to full production
-              coordination, creative direction, and strategic guidance for brands entering
-              the Dubai market.
+              coordination for commercial, fashion, and editorial shoots.
             </p>
           </Reveal>
         </Container>
@@ -56,22 +55,9 @@ export default function ServicesPage() {
                 </div>
                 <h2 className="font-display mt-5 text-2xl sm:text-3xl">{service.title}</h2>
                 <p className="mt-4 text-sm leading-relaxed text-paper/70">{service.short}</p>
-                {service.note && (
-                  <p className="mt-4 rounded-sm border border-accent/30 bg-accent/5 p-4 text-xs leading-relaxed text-paper/70">
-                    {service.note}
-                  </p>
-                )}
                 <div className="mt-6">
-                  <MagneticButton
-                    href={
-                      service.slug === "strategic-growth-consulting"
-                        ? "/book?type=Strategic+Consulting"
-                        : `/book?type=${encodeURIComponent(service.title)}`
-                    }
-                  >
-                    {service.slug === "strategic-growth-consulting"
-                      ? "Start a Consulting Inquiry"
-                      : "Book This Service"}
+                  <MagneticButton href={`/book?type=${encodeURIComponent(service.title)}`}>
+                    Book This Service
                   </MagneticButton>
                 </div>
               </div>

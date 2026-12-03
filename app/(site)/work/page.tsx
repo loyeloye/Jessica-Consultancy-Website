@@ -163,7 +163,7 @@ export default async function WorkPage() {
       <section className="bg-ink-soft py-16">
         <Container className="flex flex-col items-center gap-6 text-center">
           <h2 className="font-display text-2xl sm:text-3xl">Have a shoot in the works?</h2>
-          <MagneticButton href="/book">Book a Production</MagneticButton>
+          <MagneticButton href="/book">Book a Talent</MagneticButton>
         </Container>
       </section>
     </>

@@ -75,7 +75,7 @@ export function Hero({
         </p>
 
         <div className="mt-10 flex flex-wrap gap-4">
-          <MagneticButton href="/book">Book a Production</MagneticButton>
+          <MagneticButton href="/book">Book a Talent</MagneticButton>
           <MagneticButton href="/talent" variant="outline">
             Register — Talent / Creative
           </MagneticButton>

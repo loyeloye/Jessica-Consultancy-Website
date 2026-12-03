@@ -2,9 +2,9 @@
 export const siteConfig = {
   name: "Summer Et Al",
   fullName: "Summer Et Al",
-  tagline: "Shoot Coordinator · Talent Booker · Creative Director",
+  tagline: "Shoot Coordinator · Talent Booker",
   metaDescription:
-    "Summer Et Al is a Dubai-based production coordination, talent booking, and creative direction studio for commercial, fashion, and editorial shoots — also available for strategic growth consulting.",
+    "Summer Et Al is a Dubai-based production coordination, talent booking, and brand partnerships studio for commercial, fashion, and editorial shoots.",
   email: "jaychukwu18@gmail.com",
   phone: "+971 54 560 5237",
   phoneHref: "+971545605237",
@@ -89,66 +89,6 @@ export const services = [
           "Campaign talent sourcing and casting",
           "Partnership development and coordination",
           "Negotiating and managing collaboration opportunities",
-        ],
-      },
-    ],
-  },
-  {
-    slug: "creative-direction",
-    title: "Creative Direction",
-    short:
-      "Concept-to-image creative direction for commercial and lifestyle campaigns — moodboarding, styling direction, and final image selection.",
-    icon: "sparkles",
-    breakdown: [
-      {
-        phase: "What's included",
-        items: [
-          "Concept development",
-          "Moodboarding and visual reference",
-          "Styling direction",
-          "Creative supervision during production",
-          "Talent direction",
-          "Final image selection",
-        ],
-      },
-    ],
-  },
-  {
-    slug: "strategic-growth-consulting",
-    title: "Strategic & Growth Consulting",
-    short:
-      "Strategic growth consulting for brands entering or expanding within the Dubai market — drawing on an established fashion, retail, and production network.",
-    icon: "trending-up",
-    breakdown: [
-      {
-        phase: "Focus areas",
-        items: [
-          "Retail expansion planning",
-          "Brand acquisition & partnerships",
-          "Marketing & visibility strategy",
-          "Market & audience expansion",
-          "Dubai image & industry influence",
-        ],
-      },
-    ],
-    note: "Currently engaged as a strategic growth consultant for a Nigerian luxury retail group expanding into new markets.",
-  },
-  {
-    slug: "product-sourcing-procurement",
-    title: "Product Sourcing & Procurement",
-    short:
-      "Sourcing and procurement support for fashion, beauty, and lifestyle brands — from supplier identification through to import-ready delivery.",
-    icon: "package",
-    breakdown: [
-      {
-        phase: "What's included",
-        items: [
-          "Fashion, beauty & lifestyle product sourcing",
-          "Supplier & manufacturer identification",
-          "Product research & market-fit assessment",
-          "Pricing & MOQ negotiation",
-          "Sample coordination & evaluation",
-          "Import & logistics coordination",
         ],
       },
     ],
@@ -249,9 +189,9 @@ export const campaigns: Campaign[] = [
       "Digital marketing",
       "Branch displays",
     ],
-    stakeholders: ["Client team", "Production team", "Talent"],
+    stakeholders: ["Client team", "Talent"],
     facts: [
-      { label: "Talent managed", value: "8" },
+      { label: "Talent managed", value: "5" },
       { label: "Production phases", value: "2" },
       { label: "Regions", value: "Middle East & Asia" },
     ],
@@ -360,7 +300,7 @@ export const clients: ClientLogo[] = [
   { name: "Olarsgrace", logo: { src: "/images/logos/olarsgrace.webp", width: 957, height: 550 } },
   { name: "OH Mobility", logo: { src: "/images/logos/oh-mobility.webp", width: 653, height: 357 } },
   { name: "flydubai", logo: { src: "/images/logos/flydubai.webp", width: 2000, height: 406 } },
-  { name: "Huda Beauty" },
+  { name: "Al Jubail Island" },
 ];
 
 export const highlights: SiteImage[] = [
@@ -379,8 +319,6 @@ export const projectTypes = [
   "Production Coordination",
   "Talent Representation & Management",
   "Brand Partnerships & Collaborations",
-  "Creative Direction",
-  "Strategic Consulting",
 ] as const;
 
 export const budgetRanges = [
