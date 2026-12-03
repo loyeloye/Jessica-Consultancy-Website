@@ -79,7 +79,7 @@ export default function AboutPage() {
           <Reveal className="flex flex-col items-center gap-6">
             <h2 className="font-display text-2xl sm:text-3xl">Ready to work together?</h2>
             <div className="flex flex-wrap justify-center gap-4">
-              <MagneticButton href="/book">Book a Production</MagneticButton>
+              <MagneticButton href="/book">Book a Talent</MagneticButton>
               <MagneticButton href="/services" variant="outline">
                 See Services
               </MagneticButton>

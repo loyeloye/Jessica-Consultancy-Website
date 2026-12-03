@@ -38,7 +38,7 @@ export default async function Home() {
           <Reveal>
             <SectionHeading
               eyebrow="Selected Work"
-              title="Campaigns coordinated, styled, and cast."
+              title="Campaigns coordinated and cast."
               description="A sample of the commercial, fashion, and lifestyle campaigns Summer Et Al has helped bring to set and to screen."
             />
           </Reveal>
@@ -95,7 +95,7 @@ export default async function Home() {
           <Reveal>
             <SectionHeading
               eyebrow="How Summer Et Al Can Help"
-              title="Production, talent, direction, and strategy."
+              title="Production, talent, and partnerships."
             />
           </Reveal>
           <div className="mt-12 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
@@ -129,13 +129,13 @@ export default async function Home() {
               &ldquo;{settings.credibilityLine}&rdquo;
             </p>
             <div className="mt-10 flex flex-wrap justify-center gap-4">
-              <MagneticButton href="/book">Book a Production</MagneticButton>
+              <MagneticButton href="/book">Book a Talent</MagneticButton>
               <MagneticButton href="/talent" variant="outline">
                 Register — Talent / Creative
               </MagneticButton>
             </div>
             <p className="mt-6 text-xs uppercase tracking-wider text-paper/40">
-              {settings.location} — available across the Middle East, Asia, and internationally
+              {settings.location} — available worldwide
             </p>
           </Reveal>
         </Container>
