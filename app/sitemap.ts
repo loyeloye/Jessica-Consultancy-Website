@@ -1,4 +1,5 @@
 import type { MetadataRoute } from "next";
+import { locations } from "@/content/locations";
 import { getPublishedPosts } from "@/lib/content";
 
 const BASE_URL = "https://summeretal.com";
@@ -26,5 +27,11 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     priority: 0.5,
   }));
 
-  return [...staticRoutes, ...postRoutes];
+  const locationRoutes: MetadataRoute.Sitemap = locations.map(({ slug }) => ({
+    url: `${BASE_URL}/locations/${slug}`,
+    changeFrequency: "monthly",
+    priority: 0.8,
+  }));
+
+  return [...staticRoutes, ...locationRoutes, ...postRoutes];
 }

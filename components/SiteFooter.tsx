@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { locations } from "@/content/locations";
 import { siteConfig } from "@/content/site";
 import { Logo } from "@/components/Logo";
 import type { SiteSettings } from "@/lib/content";
@@ -16,6 +17,10 @@ export function SiteFooter({
     ...(showBlog ? [{ href: "/blog", label: "Journal" }] : []),
     { href: "/book", label: `Book ${settings.name}` },
     { href: "/talent", label: "Register (Talent / Creative)" },
+    ...locations.map(({ slug, city }) => ({
+      href: `/locations/${slug}`,
+      label: `Talent in ${city}`,
+    })),
   ];
 
   return (

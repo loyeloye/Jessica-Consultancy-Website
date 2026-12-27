@@ -7,7 +7,7 @@ import { getSettings } from "@/lib/content";
 export async function generateMetadata(): Promise<Metadata> {
   const settings = await getSettings();
   return {
-    title: `Contact — ${settings.name}`,
+    title: "Contact",
     description: settings.metaDescription,
   };
 }

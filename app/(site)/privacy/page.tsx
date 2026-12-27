@@ -4,7 +4,7 @@ import { Reveal } from "@/components/Reveal";
 import { siteConfig } from "@/content/site";
 
 export const metadata: Metadata = {
-  title: `Privacy Policy — ${siteConfig.name}`,
+  title: "Privacy Policy",
   description: `How ${siteConfig.name} collects, uses, and protects your information.`,
 };
 

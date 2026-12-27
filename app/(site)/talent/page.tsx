@@ -5,7 +5,7 @@ import { Reveal } from "@/components/Reveal";
 import { siteConfig } from "@/content/site";
 
 export const metadata: Metadata = {
-  title: `Talent & Creative Registration — ${siteConfig.name}`,
+  title: "Talent & Creative Registration",
   description: siteConfig.metaDescription,
 };
 

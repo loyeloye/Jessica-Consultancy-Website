@@ -4,7 +4,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Container } from "@/components/Container";
 import { MagneticButton } from "@/components/MagneticButton";
-import { getPostBySlug, getPublishedPosts, getSettings } from "@/lib/content";
+import { getPostBySlug, getPublishedPosts } from "@/lib/content";
 import { excerptFrom, renderMarkdown } from "@/lib/markdown";
 
 export async function generateStaticParams() {
@@ -16,12 +16,12 @@ export async function generateMetadata({
   params,
 }: PageProps<"/blog/[slug]">): Promise<Metadata> {
   const { slug } = await params;
-  const [post, settings] = await Promise.all([getPostBySlug(slug), getSettings()]);
+  const post = await getPostBySlug(slug);
   if (!post) return { title: "Not found" };
 
   const description = post.excerpt || excerptFrom(post.body);
   return {
-    title: `${post.title} — ${settings.name}`,
+    title: post.title,
     description,
     openGraph: {
       title: post.title,
