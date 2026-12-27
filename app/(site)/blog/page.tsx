@@ -9,7 +9,7 @@ import { excerptFrom } from "@/lib/markdown";
 export async function generateMetadata(): Promise<Metadata> {
   const settings = await getSettings();
   return {
-    title: `Journal — ${settings.name}`,
+    title: "Journal",
     description: `Notes on production, casting, and creative direction from ${settings.name}.`,
   };
 }

@@ -4,7 +4,7 @@ import { Reveal } from "@/components/Reveal";
 import { siteConfig } from "@/content/site";
 
 export const metadata: Metadata = {
-  title: `Terms of Service — ${siteConfig.name}`,
+  title: "Terms of Service",
   description: `The terms that apply to using the ${siteConfig.name} website and booking our services.`,
 };
 

@@ -11,7 +11,7 @@ import { sectors } from "@/content/site";
 export async function generateMetadata(): Promise<Metadata> {
   const settings = await getSettings();
   return {
-    title: `Work — ${settings.name}`,
+    title: "Work",
     description: settings.metaDescription,
   };
 }
